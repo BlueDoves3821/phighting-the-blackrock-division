@@ -1,6 +1,6 @@
 type: StaticWall
 name: "Blackrock Wall Breaker"
-description: "When placed on top of a wall, it replaces it with itself, can be broken down to clear a path for units/logistics, requires a set amount of blackrock tokens to construct it."
+description: "When placed on top of a wall, it replaces it with itself, can be broken down to clear a path for units/logistics, requires atleast one blackrock token in storage to construct it."
 details: "[red]WARNING: USING THE WALL BREAKER WILL CAUSE IRREPAIRABLE DAMAGE TO THE SECTOR, USE AT YOUR OWN RISK!"
 variants: 0
 hideDetails: false
@@ -14,5 +14,5 @@ researchCost: [
 category: effect
 research: blackrock-core-zone-tile
 requirements: [
-  blackrock-token/750
+  blackrock-token/1
 ]
