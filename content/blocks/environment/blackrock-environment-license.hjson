@@ -1,0 +1,22 @@
+name: "Blackrock Environment License"
+description: '''
+A license that allows you to change the environment, whether if it's by placing permanent floors or removing walls for either a quick passage or extra space, this license allows you to do just that.
+
+in order to use any blocks that require this license, you must have atleast one blackrock token in your storage, for other blocks it also requires one of eight tokens, sometimes multiple, the blocks are located in the "utility" section at the very bottom of the list.
+'''
+details: '''
+DISCLAIMER: The Korblox Administration may be partally responsible for any irreparable damage to any sector you've landed on whilst having this license, as any removed wall or replaced flooring is [red]NOT[] able to be recovered.
+'''
+    buildVisibility: editorOnly
+    type: Wall
+    placeableLiquid: true
+    health: 0
+    size: 2
+	requirements: [
+	]
+  research: {
+    parent: blackrock-token-factory
+    requirements: [
+      blackrock-token/15000
+]
+}

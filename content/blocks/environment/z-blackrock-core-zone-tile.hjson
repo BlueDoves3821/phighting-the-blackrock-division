@@ -1,0 +1,15 @@
+type: Floor
+name: Blackrock Core Zone Tile
+description: A placeable core zone tile, used for placing cores that require a core zone to be placed.
+details: Once placed, it cannot be removed.
+hideDetails: false
+variants: 0
+allowCorePlacement: true
+researchCost: [
+  blackrock-token/1000
+]
+category: effect
+research: blackrock-environment-license
+requirements: [
+  blackrock-token/1
+]

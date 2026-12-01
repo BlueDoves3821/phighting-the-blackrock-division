@@ -1,0 +1,24 @@
+type: Floor
+name: "[#8378DF]Grav []Steamplate Floor"
+description: A permanent tile that has passive steam-like attributes, useful for any factories/generators that require it.
+details: Once placed, it cannot be removed.
+hideDetails: false
+attributes: {
+  steam: 1.25
+}
+drawEdgeIn: false
+drawEdgeOut: false
+emitLight: true
+lightColor: 8378DFA3
+lightRadius: 25
+variants: 0
+researchCost: [
+  blackrock-token/2000
+  grav-token/1000
+]
+category: effect
+research: blackrock-environment-license
+requirements: [
+  blackrock-token/1
+  grav-token/1
+]
