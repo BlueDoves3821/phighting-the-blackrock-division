@@ -1,0 +1,21 @@
+type: RemoveWall
+name: "[#FF0066]Subspace[] Environment Breaker"
+description: "Completely removes walls, tall blocks & trees to clear a path for units/logistics."
+details: "[red]WARNING: USING THE ENVIRONMENT BREAKER WILL CAUSE IRREPAIRABLE DAMAGE TO THE SECTOR, USE AT YOUR OWN RISK!"
+variants: 0
+hideDetails: false
+breakable: true
+breakSound: rockBreak
+placeSound: blockBreak1
+instantBuild: true
+instantDeconstruct: true
+researchCost: [
+  blackrock-token/5000
+  subspace-token/3500
+]
+category: effect
+research: blackrock-environment-license
+requirements: [
+  blackrock-token/1
+  subspace-token/1
+]
