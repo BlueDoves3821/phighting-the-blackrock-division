@@ -1,6 +1,6 @@
 type: RemoveWall
 name: "[#FF0066]Subspace[] Environment Breaker"
-description: "Completely removes walls, tall blocks & trees to clear a path for units/logistics."
+description: "Completely removes walls, tall blocks, trees & somehow flattens cliffs to clear a path for units/logistics."
 details: "[red]WARNING: USING THE ENVIRONMENT BREAKER WILL CAUSE IRREPAIRABLE DAMAGE TO THE SECTOR, USE AT YOUR OWN RISK!"
 variants: 0
 hideDetails: false
