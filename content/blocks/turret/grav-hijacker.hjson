@@ -3,7 +3,7 @@ name: '''
 [#8378DF]Grav []Hijacker
 '''
 description: '''
-Low-ranged parallax-esque turret, hijacks units, making them unable to move or shoot.
+Medium-ranged parallax-esque turret, hijacks units, making them unable to move or shoot.
 '''
   size: 2
   force: 50
@@ -12,7 +12,7 @@ Low-ranged parallax-esque turret, hijacks units, making them unable to move or s
   unitSort: strongest
   scaledForce: 50
   health: 600
-  range: 200
+  range: 260
   damage: 1
   rotateSpeed: 15
   consumes: {
