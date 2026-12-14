@@ -1,0 +1,26 @@
+type: Floor
+name: "[#2CBFA2]Medkit []Healing Floor"
+description: A permanent tile that heals units who step on the tile, regardless if it's ally or foe."
+details: Once placed, it cannot be removed.
+hideDetails: false
+attributes: {
+  light: 1.25
+}
+status: medkits-regen
+statusDuration: 800
+drawEdgeIn: false
+drawEdgeOut: false
+emitLight: true
+lightColor: 2CBFA2A3
+lightRadius: 25
+variants: 0
+researchCost: [
+  blackrock-token/2000
+  medkit-token/1000
+]
+category: effect
+research: blackrock-environment-license
+requirements: [
+  blackrock-token/1
+  medkit-token/1
+]
