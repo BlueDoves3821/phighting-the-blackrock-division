@@ -1,6 +1,6 @@
 type: Floor
 name: "[#2CBFA2]Medkit []Healing Floor"
-description: A permanent tile that heals units who step on the tile, regardless if it's ally or foe."
+description: "A permanent tile that heals units who step on the tile, regardless if it's ally or foe."
 details: Once placed, it cannot be removed.
 hideDetails: false
 attributes: {
